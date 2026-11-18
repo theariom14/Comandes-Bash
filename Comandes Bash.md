@@ -58,7 +58,7 @@ Transforma tot el codi font directament en un fitxer binari per a que l'ordinado
 
   Fase 2: Es fa servir un compilador per traduir tot el conjunt d'instruccions en un executable.
 
-  Fase 3: Es llança i s'executa el fitxer resultant directament a la màquina.
+  Fase 3: Es llença i s'executa el fitxer final directament a la màquina.
 
   
 Interpretat: (arxiu .sh)
