@@ -9,46 +9,42 @@ La diferencia entre emular i virtualitzar un sistema es:
   Emular consoles: Utilitzen xips molt més personalitzats que l'ordinador no ente de forma nativa. I per a poder executar-ho ho ha de fer amb unes instruccions molt especifiques pas a pas.
 
 # b)
-Comandes utilitzades: 
-- pwd: té el seu origen de expresió en "Print Working Directory".
+Comandes de bash: 
+- pwd: Print Working Directory.
 
-- ls: té el seu origen de expresió en "List".
+- ls: List.
 <img width="1033" height="65" alt="image" src="https://github.com/user-attachments/assets/8addf3e6-4cae-4fd9-a9ea-99975d95d079" />
 
-- cd: té el seu origen de expresió en "Change Directory".
+- cd: Change Directory.
 <img width="340" height="42" alt="image" src="https://github.com/user-attachments/assets/d9a07b4e-4945-449e-b0f9-f635e32423a5" />
 
-- mkdir: té el seu origen de expresió en "Make Directory".
+- mkdir: Make Directory.
 <img width="346" height="48" alt="image" src="https://github.com/user-attachments/assets/473737bb-e691-4ce5-87af-16272fecee33" />
 
-- touch: té el seu origen de expresió en "touch".
+- touch: crear un fitxer nou.
 
-- cp: té el seu origen de expresió en "Copy".
+- cp: Copy.
 
-- mv: té el seu origen de expresió en "Move".
+- mv: Move o també per a cambiar el nom del ficher/direcotri.
 
-- rm: té el seu origen de expresió en "Remove".
+- rm: Remove.
 <img width="320" height="35" alt="image" src="https://github.com/user-attachments/assets/7408ae38-da17-4786-81d1-45604b80f7ad" />
 
-- cat: té el seu origen de expresió en "Concatenate".
+- cat: mostar el contingut d'un fitxer.
 
-- head / tail: té el seu origen de expresió en "head (adalt perque es cap), tail (abaix perque es cua)".
+- head / tail: mirar les 10 primeres línies i les 10 últimes d'un fitxer.
 
-- vi: té el seu origen de expresió en "visual mode".
+- vi: obres el editor de text avançat.
 
-- nano / vim: té el seu origen de expresió en "fa referencia a que es mes petit".
+- nano: el editor de text bàsic.
 
-- top / htop: té el seu origen de expresió en "table of processes i Hosted TOP".
+- help: obres l'ajuda bàsica de les comandes.
 
-- ps: té el seu origen de expresió en "Process Status".
+- apt update: actualitzes la llista de programes i paquets que hi han als repositoris.
 
-- help: té el seu origen de expresió en "help/ajuda".
+- apt upgrade: actualitzes els programes que tens instal·lats a la teva maquina.
 
-- apt update: té el seu origen de expresió en "Advanced Package Tool".
-
-- apt upgrade: té el seu origen de expresió en "actualitzar a una versió superior".
-
-- man: té el seu origen de expresió en "manual".
+- man: obres el manual.
 
 # c)
 Compilat: (arxiu .cpp)
