@@ -91,6 +91,6 @@ Utilitza $ echo "..." >> usuaris.log per crear un fitxer usuaris.log que registr
 
 • Executa el fitxer resultant amb $ bash sys_check.sh i documenta per què surt un error i com solucionar-ho.
 
-ACABAR B Y HACER C
+ACABAR B Y HACER C y D
 
 
