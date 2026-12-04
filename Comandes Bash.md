@@ -1,4 +1,4 @@
-### Exercici 1:
+# Exercici 1:
 
 # a)
 La diferencia entre emular i virtualitzar un sistema es:
