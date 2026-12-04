@@ -83,14 +83,3 @@ Utilitza $ echo "..." >> usuaris.log per crear un fitxer usuaris.log que registr
 
 <img width="780" height="64" alt="Screenshot 2026-11-05 132357" src="https://github.com/user-attachments/assets/b5208a22-f8b4-41b6-8cf3-8187ade39ae3" />
 
-
-# b)
-• Crea el script sys_check.sh a la carpeta scripts i mostra l'escructura del projecte amb $ ls * des del directory docs_bash.
-
-• Utilitza nano o vim per editar el fitxer, aquest ha d'imprimir la data actual i actualitzar la llibreria de paquets del sistema.
-
-• Executa el fitxer resultant amb $ bash sys_check.sh i documenta per què surt un error i com solucionar-ho.
-
-ACABAR B Y HACER C y D
-
-
