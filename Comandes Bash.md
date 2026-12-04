@@ -1,6 +1,6 @@
 # Exercici 1:
 
-# a)
+## a)
 La diferencia entre emular i virtualitzar un sistema es:
   Virtualitzar: Es una capa de programari anomenada hipervisor reparteix els recursos físics de l'ordinador directament entre el sistema amfitrió i el convidat. El procesador executa ordres de forma nativa, sense que faci falta traduirlo.
 
@@ -8,7 +8,7 @@ La diferencia entre emular i virtualitzar un sistema es:
 
   Emular consoles: Utilitzen xips molt més personalitzats que l'ordinador no ente de forma nativa. I per a poder executar-ho ho ha de fer amb unes instruccions molt especifiques pas a pas.
 
-# b)
+## b)
 Comandes de bash: 
 - pwd: Print Working Directory.
 
@@ -46,7 +46,7 @@ Comandes de bash:
 
 - man: obres el manual.
 
-# c)
+## c)
 Compilat: (arxiu .cpp)
 Transforma tot el codi font directament en un fitxer binari per a que l'ordinador ho entengui, ho fa avans de fer cap altre execució, això fa que el programa funcioni d'una forma més eficient.
 
@@ -60,9 +60,9 @@ Transforma tot el codi font directament en un fitxer binari per a que l'ordinado
 Interpretat: (arxiu .sh)
 S'utilitza l'intèrpret (un component extern) que llegeix, tradueix i executa el codi, tot a la vegada, mentre el sistema executa les seves accións.
 
-### Exercici 2:
+# Exercici 2:
 
-# a)
+## a)
 • Crea un directori anomenat docs_bash dins de la teva carpeta personal.
 
 <img width="373" height="49" alt="Screenshot 2026-11-05 125613" src="https://github.com/user-attachments/assets/00896c11-92e5-4382-9057-c1263a97a3bb" />
